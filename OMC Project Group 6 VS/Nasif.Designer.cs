@@ -1,6 +1,6 @@
 ﻿namespace OMC_Project_Group_6_VS
 {
-    partial class Form1
+    partial class Nasif
     {
         /// <summary>
         ///  Required designer variable.
